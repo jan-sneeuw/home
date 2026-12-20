@@ -32,7 +32,7 @@ Moreover, I have a long-standing passion for cybersecurity. Both through my work
 Here are some things I’m been working on:
 
 - [**CySec Blog**](/home/blog/) — A blog where I occasionally publish write-ups on cybersecurity concepts and challenges I find noteworthy.
-- [TryHackMe](https://tryhackme.com/p/sneeuw?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=b53eb61108bc&utm_source=copy&share_date=2026-12-20&sharerId=67ee869d83b5c92ec53a312d) — My THM profile. I finished both the _Cyber Security 101_ and _Jr Penetration Tester (Legacy)_ paths, and am redoing the updated _Jr Penetration Tester_ path. Moreover, I generally try to complete as many CTFs and walkthroughs that sound interesting to me, independent of any path.
+- [**TryHackMe**](https://tryhackme.com/p/sneeuw?utm_campaign=social_share&utm_medium=social&utm_content=profile&cardVersion=b53eb61108bc&utm_source=copy&share_date=2026-12-20&sharerId=67ee869d83b5c92ec53a312d) — My THM profile. I finished both the _Cyber Security 101_ and _Jr Penetration Tester (Legacy)_ paths, and am redoing the updated _Jr Penetration Tester_ path. Moreover, I generally try to complete as many CTFs and walkthroughs that sound interesting to me, independent of any path.
 
 <!--
 - **ML Project** — I am looking to get more into Machine Learning and plan to follow old exercises of a Practical Lab taught at the University of Bonn in 2025. More to follow soon.
