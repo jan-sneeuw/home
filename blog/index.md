@@ -5,7 +5,7 @@ title: "Blog"
 
 # Cybersecurity Blog
 
-Welcome to my cybersecurity blog! I am planning on posting small tid-bits, write-ups of CTF-challenges and learning experiences that are connected to cybersecurity in some way and that I found interesting.
+Welcome to my cybersecurity blog! I publish small tid-bits, write-ups of CTF-challenges and learning experiences that are connected to cybersecurity in some way and that I found interesting.
 
 <div class="blog-list">
   {% for post in site.posts %}
