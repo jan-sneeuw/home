@@ -59,6 +59,8 @@ Here are some cybersecurity-related projects that I have worked on in the past.
 
 ## Mathematics
 
+A selected collection of notes/theses from my studies that I am particularly proud of.
+
 ### Seminar Talks
 - [Homotopy Groups of Wedges of Spheres](/home/uploads/Homotopy_Groups_of_Wedges_of_Spheres.pdf) — The homotopy groups $\pi_n(T)$ for a finite wedge sum of spheres $T$ can be computed as $\bigoplus_{i=1}^\infty \pi_n(S^{q_i})$, where the *heights* $q_i$ can be calculated algorithmically.
 - [Eilenberg—MacLane Spaces](/home/uploads/EM-spaces.pdf) — Definition of $K(G,n)$-spaces and proof of the classical Brown-Representability Theorem $[X,K(G,n)]_* \cong H^n(X;G)$.
