@@ -46,7 +46,7 @@ Here are some things I’m been working on:
 <br>
 
 ## Past Projects
-Here are some miscellaneous projects that I have worked on in the past.
+Here are some cybersecurity-related projects that I have worked on in the past.
 
 - [**Penetration Test**](/home/uploads/Pentest_Report.pdf) — Authorized penetration testing of the domain Bikeseek.org using common tools such as Burpsuite. Successful XSS-attack documented.
 - [**Collaborative Text Editor**](https://github.com/jan-sneeuw/Collaborative-Text-Editor) — Developed a collaborative text-editor using e.g. Javascript, Node.js and socket.io. Comparable to a simplified version of Google-Docs. 
@@ -58,7 +58,8 @@ Here are some miscellaneous projects that I have worked on in the past.
 <br>
 
 ## Mathematics
-Below is a selection of seminar notes that I have written over the past few years.
+
+### Seminar Talks
 - [Homotopy Groups of Wedges of Spheres](/home/uploads/Homotopy_Groups_of_Wedges_of_Spheres.pdf) — The homotopy groups $\pi_n(T)$ for a finite wedge sum of spheres $T$ can be computed as $\bigoplus_{i=1}^\infty \pi_n(S^{q_i})$, where the *heights* $q_i$ can be calculated algorithmically.
 - [Eilenberg—MacLane Spaces](/home/uploads/EM-spaces.pdf) — Definition of $K(G,n)$-spaces and proof of the classical Brown-Representability Theorem $[X,K(G,n)]_* \cong H^n(X;G)$.
 
