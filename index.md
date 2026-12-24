@@ -49,6 +49,7 @@ Here are some things I’m been working on:
 Here are some cybersecurity-related projects that I have worked on in the past.
 
 - [**Penetration Test**](/home/uploads/Pentest_Report.pdf) — Authorized penetration testing of the domain Bikeseek.org using common tools such as Burpsuite. Successful XSS-attack documented.
+- **Keylogger** - Followed a blogpost and wrote a (rudimentary) keylogger in Python for Linux-based machines. Learned basic malware-development, testing, and storage skills.
 - [**Collaborative Text Editor**](https://github.com/jan-sneeuw/Collaborative-Text-Editor) — Developed a collaborative text-editor using e.g. Javascript, Node.js and socket.io. Comparable to a simplified version of Google-Docs. 
 
 <br>
